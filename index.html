@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Human Firewall — Security Awareness Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav">
+  <div class="nav-brand">
+    <span class="nav-mark">PI</span>
+    <span class="nav-name">PRATINIK INFOTECH</span>
+  </div>
+  <div class="nav-file">FILE NO. SEC&#8209;2026&#8209;01 &middot; SECURITY AWARENESS PROGRAM</div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-tag">CASE FILE &middot; OPEN</div>
+    <h1 class="hero-title">THE<br>HUMAN<br>FIREWALL</h1>
+    <p class="hero-sub">Every breach starts somewhere. Most start with one person, one email,
+      one moment of trust. This program trains your team to be the control that
+      catches it &mdash; before it becomes an incident.</p>
+    <div class="hero-actions">
+      <a href="#modules" class="btn btn-primary">Begin Training</a>
+      <a href="#simulation" class="btn btn-ghost">Skip to Simulation</a>
+    </div>
+    <div class="hero-stamp" aria-hidden="true">CONFIDENTIAL</div>
+  </section>
+
+  <!-- MODULES -->
+  <section class="modules" id="modules">
+    <div class="section-head">
+      <span class="eyebrow">Training Modules</span>
+      <h2>Three files. Three habits worth building.</h2>
+    </div>
+
+    <div class="dossier-grid">
+
+      <article class="dossier" data-file="01">
+        <button class="dossier-head" aria-expanded="false">
+          <span class="dossier-file">FILE 01</span>
+          <span class="dossier-title">Phishing Awareness</span>
+          <span class="dossier-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="dossier-body">
+          <p class="dossier-brief">A phishing email doesn't need to fool everyone. It only
+            needs to fool one person, once. Here's what gives them away.</p>
+          <ul class="clue-list">
+            <li><strong>Sender domain mismatch.</strong> "Microsoft" sending from a domain
+              that isn't microsoft.com is the single biggest tell &mdash; check it every time.</li>
+            <li><strong>Manufactured urgency.</strong> "24 hours," "immediately," "your account
+              will be suspended" &mdash; urgency is designed to shut off your judgment.</li>
+            <li><strong>Links that don't match their label.</strong> Hover before you click.
+              The visible text and the actual destination are often two different places.</li>
+            <li><strong>Generic greetings on a "personal" request.</strong> "Dear valued
+              customer" from a company that supposedly knows you well enough to flag fraud.</li>
+            <li><strong>Requests for credentials by email.</strong> No legitimate IT team
+              asks you to type your password into a link they sent you.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dossier" data-file="02">
+        <button class="dossier-head" aria-expanded="false">
+          <span class="dossier-file">FILE 02</span>
+          <span class="dossier-title">Password Hygiene</span>
+          <span class="dossier-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="dossier-body">
+          <p class="dossier-brief">Passwords fail in predictable ways. The fixes are boring
+            and they work &mdash; that's the whole point.</p>
+          <ul class="clue-list">
+            <li><strong>Length beats complexity.</strong> A 16-character passphrase beats
+              an 8-character mess of symbols, and it's easier to remember.</li>
+            <li><strong>One password, one account.</strong> Reuse is why a leak at one
+              random site can unlock your work account too.</li>
+            <li><strong>Let a manager remember for you.</strong> Password managers remove
+              the incentive to reuse or simplify passwords out of fatigue.</li>
+            <li><strong>Turn on MFA everywhere it's offered.</strong> It stops the vast
+              majority of account takeovers even after a password is stolen.</li>
+            <li><strong>Never share, never write on a sticky note.</strong> If someone
+              "needs" your password to help you, that's the red flag, not the fix.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dossier" data-file="03">
+        <button class="dossier-head" aria-expanded="false">
+          <span class="dossier-file">FILE 03</span>
+          <span class="dossier-title">Social Engineering</span>
+          <span class="dossier-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="dossier-body">
+          <p class="dossier-brief">Social engineering skips the technology and attacks
+            trust directly. It works on confident people too &mdash; that's not a flaw
+            in you, it's the design of the attack.</p>
+          <ul class="clue-list">
+            <li><strong>Pretexting.</strong> A fabricated scenario &mdash; "I'm from
+              corporate IT, I need your badge number" &mdash; built to sound routine.</li>
+            <li><strong>Authority pressure.</strong> Attackers impersonate executives or
+              vendors because people hesitate to question a "boss."</li>
+            <li><strong>Tailgating.</strong> Following someone through a badge-locked
+              door on the strength of a smile and a box in their arms.</li>
+            <li><strong>Verify out-of-band.</strong> A strange request from a known person?
+              Confirm it through a different channel &mdash; call them, don't reply to the email.</li>
+            <li><strong>Slowing down is allowed.</strong> "Let me call you back" is always
+              an acceptable response to pressure, no matter who's asking.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SIMULATION -->
+  <section class="simulation" id="simulation">
+    <div class="section-head">
+      <span class="eyebrow">Assessment</span>
+      <h2>The Inbox Test</h2>
+      <p class="sim-intro">Eight messages, pulled from a live inbox. For each one, decide:
+        flag it as phishing, or clear it as safe. Your call is logged below.</p>
+    </div>
+
+    <div class="sim-stage">
+
+      <div class="sim-start" id="simStart">
+        <p class="sim-start-copy">This takes about three minutes. There's no penalty for
+          getting one wrong &mdash; that's what the training is for.</p>
+        <button class="btn btn-primary" id="startSimBtn">Open the Inbox</button>
+      </div>
+
+      <div class="sim-runner" id="simRunner" hidden>
+        <div class="sim-progress-bar">
+          <div class="sim-progress-track">
+            <div class="sim-progress-fill" id="progressFill"></div>
+          </div>
+          <span class="sim-progress-label" id="progressLabel">Message 1 of 8</span>
+        </div>
+
+        <div class="inbox">
+          <aside class="inbox-list" id="inboxList" aria-label="Message list"></aside>
+
+          <div class="inbox-reader" id="inboxReader">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="sim-results" id="simResults" hidden>
+        <div class="results-dial">
+          <span class="results-score" id="resultsScore">0/8</span>
+          <span class="results-label">correctly identified</span>
+        </div>
+        <p class="results-verdict" id="resultsVerdict"></p>
+        <div class="results-table" id="resultsTable"></div>
+        <button class="btn btn-ghost" id="retryBtn">Run It Again</button>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>Security Awareness Training Program &middot; Internal Use</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
